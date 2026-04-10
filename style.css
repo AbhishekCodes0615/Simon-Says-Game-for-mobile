@@ -1,0 +1,92 @@
+body{
+    text-align: center;
+    background-color: #1A1A1A;
+    color: white;;
+
+}
+.btn{
+    height: 150px;
+    width: 150px;
+    border: 3px solid black;
+    margin: 1rem;
+    border-radius: 15px;
+    
+}
+.game_box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.one{
+    background-color: #FF4C4C;
+    box-shadow: 4px 4px  black;
+}
+.two{
+    background-color: #4CFF4C;
+    box-shadow: 5px 5px  black;
+}
+.three{
+    background-color: #4CA6FF;
+    box-shadow: 4px 4px  black;
+}
+.four{
+    background-color: #FFFF4C;
+    box-shadow: 4px 4px  black;
+}
+.five{
+    background-color: #B84CFF;
+    box-shadow: 4px 4px  black;
+}
+.six{
+    background-color: #FF914C;
+    box-shadow: 4px 4px  black;
+}  
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color: rgb(1, 65, 1);
+    
+}
+.one:hover{
+    box-shadow: 3px 3px #FF4C4C;
+    border: 3px solid #FF4C4C;
+}
+.two:hover{
+    box-shadow: 3px 3px #4CFF4C;
+    border: 3px solid #4CFF4C;
+}
+.three:hover{
+    box-shadow: 3px 3px #4CA6FF;
+    border: 3px solid #4CA6FF;
+}
+.four:hover{
+    box-shadow: 3px 3px #FFFF4C;
+    border: 3px solid #FFFF4C;
+}
+.five:hover{
+    box-shadow: 3px 3px #B84CFF;
+    border: 3px solid #B84CFF;
+}
+.six:hover{
+    box-shadow: 3px 3px #FF914C;
+    border: 3px solid #FF914C;
+}
+
+
+button{
+    margin: 50px;
+    background-color: green;
+    color: white;
+    border: none;
+    width: 250px;
+    height: 75px;
+    border-radius: 15px;
+    padding: 10px;
+
+    font-size: large;
+    transition: transform 0.2s ease-in-out;
+}
+button:hover{
+    transform: scale(1.2);
+}
