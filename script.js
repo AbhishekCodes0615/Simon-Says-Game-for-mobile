@@ -5,7 +5,7 @@ let level = 0;
 let btnColor = ["one","two","three","four","five","six"];
 let body = document.querySelector("body");
 let btn = document.querySelector("button")
-btn.addEventListener("click",function(){
+btn.addEventListener("touchstart",function(){
     if(start == false){
         start = true;
     }
